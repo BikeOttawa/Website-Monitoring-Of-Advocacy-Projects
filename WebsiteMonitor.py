@@ -181,7 +181,8 @@ def Main():
     "./FullWebsiteDiff",
     "./Data",
     "./Diff",
-    "./OldDiff"
+    "./OldDiff",
+	"./Log"
   ]
   DirectoryCreation(DirectoryList)
 
